@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: teacheropedia-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: CHANNEL_ID
+        value: "@teacheropediaofficial"
+      - key: CHANNEL_LINK
+        value: "https://t.me/teacheropediaofficial"
